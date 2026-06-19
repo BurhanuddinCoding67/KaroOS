@@ -1,0 +1,23 @@
+name: KaroOS Build Pipeline
+version: "1.0.0"
+
+target:
+  arch: x86_64
+  platform: virtualbox
+  format: iso
+
+stages:
+  - name: toolchain
+    script: setup_toolchain.sh
+  - name: bootloader
+    script: build_boot.sh
+  - name: kernel
+    script: build_kernel.sh
+  - name: libc
+    script: build_libc.sh
+  - name: gui
+    script: build_gui.sh
+  - name: apps
+    script: build_apps.sh
+  - name: iso
+    script: make_iso.sh

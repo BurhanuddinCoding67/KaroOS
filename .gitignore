@@ -1,0 +1,13 @@
+build/output/
+*.o
+*.a
+*.so
+*.iso
+*.img
+*.bin
+*.elf
+*.log
+*.tmp
+node_modules/
+__pycache__/
+.DS_Store

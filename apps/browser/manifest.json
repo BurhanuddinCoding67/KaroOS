@@ -1,0 +1,8 @@
+{
+  "id": "karos.browser",
+  "name": "KaroBrowser",
+  "version": "0.1.0",
+  "entry": "browser",
+  "icon": "browser.png",
+  "category": "internet"
+}
