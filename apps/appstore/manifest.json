@@ -1,8 +1,0 @@
-{
-  "id": "karos.appstore",
-  "name": "KaroStore",
-  "version": "0.1.0",
-  "entry": "appstore",
-  "icon": "appstore.png",
-  "category": "system"
-}

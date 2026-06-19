@@ -1,4 +1,0 @@
-{
-  "root": { "uid": 0, "gid": 0, "home": "/root", "shell": "/bin/karosh" },
-  "default_user": { "uid": 1000, "gid": 1000, "home": "/home/user", "shell": "/bin/karosh" }
-}

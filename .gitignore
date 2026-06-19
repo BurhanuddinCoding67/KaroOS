@@ -1,13 +1,97 @@
+# Karo OS Build Artifacts
+# Generated files and directories to exclude from version control
+
+# Build output
 build/output/
+build/obj/
+build/iso/
+
+# Generated files
 *.o
 *.a
 *.so
+*.elf
+*.bin
 *.iso
 *.img
-*.bin
-*.elf
+
+# Build logs
 *.log
-*.tmp
-node_modules/
-__pycache__/
+build.log
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*temp*
+
+# Compiler cache
+.cache/
+ccache/
+
+# Debug symbols
+*.dSYM/
+*.su
+
+# Dependency files
+*.d
+*.dep
+
+# Test outputs
+test-results/
+coverage/
+
+# Local configuration overrides
+local.conf
+.env.local
+
+# Kernel/bootloader specific
+*.asm~
+*.o.d
+vmlinuz
+System.map
+
+# Documentation build output
+docs/_build/
+docs/.doctrees/
+
+# Python cache (if used in build scripts)
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules (if used)
+node_modules/
+
+# Package manager locks (partial - keep package.json)
+package-lock.json
+yarn.lock
+
+# Distribution artifacts
+dist/
+*.tar.gz
+*.tar.bz2
+*.zip
+
+# Virtual machine files
+*.vmdk
+*.vdi
+*.vhd
+*.qcow2
+
+# Archives
+*.tar
+*.gz
+*.bz2
+*.rar
+
+# Disk images
+*.img
+*.iso~

@@ -1,8 +1,0 @@
-{
-  "id": "karos.texteditor",
-  "name": "KaroEdit",
-  "version": "0.1.0",
-  "entry": "texteditor",
-  "icon": "texteditor.png",
-  "category": "productivity"
-}
